@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+    color: black;
+    text-align: left;
+    padding-left: 310px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-shadow:
+        -1px -1px 0 gray,  
+         3px -1px 0 gray,
+        -1px  1px 0 gray,
+         3px  3px 0 gray;
+}
+
+.inputForm {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+    width: 400px;     
+    text-align: center;    
+}
+
+.inputForm label {
+    display: flex;        
+    align-items: center; 
+    margin-bottom: 10px;            
+}
+
+.inputForm input[type="text"],
+.inputForm input[type="date"],
+.inputForm input[type="email"],
+.inputForm input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#maintext button {
+    background-color: white;
+    border: 2px solid #e7e7e7;
+    color: black;
+    padding: 16px 32px;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+#maintext button:hover {
+    background-color: #e7e7e7;
+}
+
+
+body {
+    color: lightgray;
+}
+
+.banner {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  background-color: white;
+  color: black;
+  background-color: hsl(60, 40%, 83%);
+  padding: 20px 30px;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.header {
+  text-align: right;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.4em;
+  font-weight: bold;
+}
+
+.header p {
+  margin: 5px 0 0;
+  font-size: 1.1em;
+  color: #d6ce93;
+}
+
+#sidebar {
+    background-color: hsl(60, 29%, 70%);
+    color: black;
+}
+
+#maintext {
+  margin-left: 310px; 
+  color: black;
+}
+
+#selectbuttons.buttons {
+  border: 2px solid #e7e7e7;
+  background-color: white;
+  color: black;
+  padding: 16px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+#selectbuttons.buttons.hover {
+  background-color: #e7e7e7;
+}

@@ -1,0 +1,50 @@
+<html>
+    <head>
+        <title>Chalkdown Housing Co-Op</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://jmb181.brighton.domains/chalkdown/housingco-opCSS.css">
+        <link rel="stylesheet" href="https://jmb181.brighton.domains/chalkdown/w3.css">
+    </head>
+    <body style="color: lightgray;">
+        <div class="w3-sidebar w3-bar-block" id="sidebar">
+            <a href="select.html" class="w3-bar-item w3-button">Select from the database</a>
+            <a href="insert.html" class="w3-bar-item w3-button">Insert into the database</a>
+        </div>
+        <h1>Chalkdown Housing Co-Op</h1>
+        <div id="maintext">
+        <div class="inputForm">
+        <h2>Input shift here:</h2>
+        <form action="connectShift.php" method="POST">
+            <input type="text" name="fName" placeholder="Enter members first name" required>
+            <input type="text" name="lName" placeholder="Enter members last name" required>
+            <input type="date" name="shiftDate" placeholder="Enter the shift date" required>
+            <p style="text-align: left;">What type of work?</p>
+            <label>
+                <input type="radio" name="workCode" value="CARE"> Pastoral Care
+            </label>
+            <label>
+                <input type="radio" name="workCode" value="CLN"> Cleaning
+            </label>
+            <label>
+                <input type="radio" name="workCode" value="FIN"> Finance
+            </label>
+            <label>
+                <input type="radio" name="workCode" value="GARD"> Gardening
+            </label>
+            <label>
+                <input type="radio" name="workCode" value="MAIN"> Maintenance
+            </label>
+            <p>Would you like to see all shifts in the past month or year?</p>
+            <label>
+                <input type="radio" name="shiftTime" value="1"> Past Month
+            </label>
+            <label>
+                <input type="radio" name="shiftTime" value="1"> Past Year
+            </label>
+            <input type="number" name="shiftLength" placeholder="Enter the number of hours worked" required>
+            <input type="text" name="workDesc" placeholder="Enter the description of the work done">
+            <button type="submit">Insert</button>
+        </form>
+        </div>
+    </body>
+</html>

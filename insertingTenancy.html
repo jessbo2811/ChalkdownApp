@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <title>Chalkdown Housing Co-Op</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://jmb181.brighton.domains/chalkdown/housingco-opCSS.css">
+        <link rel="stylesheet" href="https://jmb181.brighton.domains/chalkdown/w3.css">
+    </head>
+    <body style="color: lightgray;">
+        <div class="w3-sidebar w3-bar-block" id="sidebar">
+            <a href="select.html" class="w3-bar-item w3-button">Select from the database</a>
+            <a href="insert.html" class="w3-bar-item w3-button">Insert into the database</a>
+        </div>
+        <h1>Chalkdown Housing Co-Op</h1>
+        <div id="maintext">
+        <div class="inputForm">
+        <h2>Input new tenancy here:</h2>
+        <form action="connectTenancy.php" method="POST">
+            <p style="text-align: left;">When does their tenancy start?</p>
+            <input type="date" name="startDate" placeholder="Enter start of tenancy" required>
+            <input type="text" name="fName" placeholder="Enter members first name" required>
+            <input type="text" name="lName" placeholder="Enter members last name" required>
+            <p style="text-align: left;">Which building is their tenancy?</p>
+            <label>
+                <input type="radio" name="building" value="Shoreway"> Shoreway
+            </label>
+            <label>
+                <input type="radio" name="building" value="Butterfly"> Butterfly
+            </label>
+            <label>
+                <input type="radio" name="building" value="Hillview"> Hillview
+            </label>
+            <input type="text" name="room" placeholder="Enter the room number" required>
+            <button type="submit">Insert</button>
+        </form>
+        </div>
+    </body>
+</html>
